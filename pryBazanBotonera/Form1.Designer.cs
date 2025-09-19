@@ -28,12 +28,47 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form1";
+            btnIngresar = new Button();
+            lblTitulo = new Label();
+            SuspendLayout();
+            // 
+            // btnIngresar
+            // 
+            btnIngresar.Location = new Point(102, 89);
+            btnIngresar.Name = "btnIngresar";
+            btnIngresar.Size = new Size(128, 41);
+            btnIngresar.TabIndex = 0;
+            btnIngresar.Text = "Ingresar";
+            btnIngresar.UseVisualStyleBackColor = true;
+            btnIngresar.Click += btnIngresar_Click;
+            // 
+            // lblTitulo
+            // 
+            lblTitulo.AutoSize = true;
+            lblTitulo.Location = new Point(39, 32);
+            lblTitulo.Name = "lblTitulo";
+            lblTitulo.Size = new Size(133, 15);
+            lblTitulo.TabIndex = 1;
+            lblTitulo.Text = "Bienvenido al programa";
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.ActiveCaption;
+            ClientSize = new Size(352, 450);
+            Controls.Add(lblTitulo);
+            Controls.Add(btnIngresar);
+            Name = "Form1";
+            Text = "Form1";
+            Load += Form1_Load;
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Button btnIngresar;
+        private Label lblTitulo;
     }
 }
