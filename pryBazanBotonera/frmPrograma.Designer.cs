@@ -50,6 +50,7 @@
             btnIzquierda.TabIndex = 1;
             btnIzquierda.Text = "<--";
             btnIzquierda.UseVisualStyleBackColor = true;
+            btnIzquierda.Click += btnIzquierda_Click;
             // 
             // btnDerecha
             // 
@@ -59,6 +60,7 @@
             btnDerecha.TabIndex = 2;
             btnDerecha.Text = "-->";
             btnDerecha.UseVisualStyleBackColor = true;
+            btnDerecha.Click += btnDerecha_Click;
             // 
             // frmPrograma
             // 
