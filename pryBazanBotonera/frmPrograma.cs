@@ -20,17 +20,16 @@ namespace pryBazanBotonera
          string [] nombres = { "Jara", "Chino", "Longo", "Licha", "Uvita" };
          int indice = 0;
         private void btnIzquierda_Click(object sender, EventArgs e)
-        {
-            indice++;
-            if (indice < nombres.Length + 1 )
+        {            
+            if (indice > 0 )
             {
-                indice++;
+                indice--;
             }
             else
             {
                 indice = 0;
             }
-            
+            lblNombre.Text = nombres[indice];
         }
 
         private void btnDerecha_Click(object sender, EventArgs e)
@@ -38,13 +37,11 @@ namespace pryBazanBotonera
             indice++;
             if (indice < nombres.Length - 1)
             {
-                indice++;
+
+                lblNombre.Text = nombres[indice];
+                
             }
-            else
-            {
-                indice = 0;
-            }
-            lblNombre.Text = nombres[indice];   
+           
         }
     }
 }
