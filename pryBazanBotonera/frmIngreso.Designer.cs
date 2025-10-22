@@ -1,6 +1,6 @@
 ﻿namespace pryBazanBotonera
 {
-    partial class Form1
+    partial class frmIngreso
     {
         /// <summary>
         ///  Required designer variable.
@@ -45,13 +45,14 @@
             // lblTitulo
             // 
             lblTitulo.AutoSize = true;
-            lblTitulo.Location = new Point(39, 32);
+            lblTitulo.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTitulo.Location = new Point(56, 35);
             lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(133, 15);
+            lblTitulo.Size = new Size(220, 25);
             lblTitulo.TabIndex = 1;
             lblTitulo.Text = "Bienvenido al programa";
             // 
-            // Form1
+            // frmIngreso
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -59,8 +60,8 @@
             ClientSize = new Size(352, 450);
             Controls.Add(lblTitulo);
             Controls.Add(btnIngresar);
-            Name = "Form1";
-            Text = "Form1";
+            Name = "frmIngreso";
+            Text = "Ingreso";
             Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();

@@ -36,9 +36,10 @@
             // lblNombre
             // 
             lblNombre.AutoSize = true;
+            lblNombre.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             lblNombre.Location = new Point(284, 92);
             lblNombre.Name = "lblNombre";
-            lblNombre.Size = new Size(51, 15);
+            lblNombre.Size = new Size(83, 25);
             lblNombre.TabIndex = 0;
             lblNombre.Text = "Nombre";
             // 
@@ -66,7 +67,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.SteelBlue;
+            BackColor = Color.Silver;
             ClientSize = new Size(667, 450);
             Controls.Add(btnDerecha);
             Controls.Add(btnIzquierda);
